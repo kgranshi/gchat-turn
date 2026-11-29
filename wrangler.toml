@@ -1,0 +1,6 @@
+name = "gchat-turn"
+main = "src/worker.js"
+compatibility_date = "2026-11-29"
+
+# Add TURN_KEY_ID and TURN_API_TOKEN as encrypted Worker Secrets.
+# Add ALLOWED_ORIGINS as a comma-separated plain-text variable.
